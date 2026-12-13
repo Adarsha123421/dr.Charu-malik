@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f7">
+  <meta name="description" content="Dr. Charu Malik — Ophthalmologist and Vitreo-Retina Specialist. Max Hospital, Sector 128, Noida.">
+  <title>Dr. Charu Malik | Ophthalmologist & Vitreo-Retina Specialist</title>
+  <style>
+    :root {
+      --ink: #202b2b;
+      --muted: #667371;
+      --teal: #315d59;
+      --teal-dark: #244642;
+      --line: #e4e9e6;
+      --paper: #f7f8f6;
+      --white: #fff;
+      --gold: #b59a68;
+      --shadow: 0 18px 55px rgba(28, 49, 46, .09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--paper); color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55; -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .page { width: min(100% - 36px, 760px); margin: 0 auto; padding: 34px 0 28px; }
+    .topline { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:24px; }
+    .brand { display:flex; align-items:center; gap:10px; color:var(--teal-dark); font-size:13px; font-weight:750; letter-spacing:.08em; text-transform:uppercase; }
+    .brand-mark { width:30px; height:30px; display:grid; place-items:center; border:1px solid #cbd8d2; border-radius:50%; font-family: Georgia,serif; font-size:19px; }
+    .top-note { color:var(--muted); font-size:12px; letter-spacing:.04em; }
+    .card { background:var(--white); border:1px solid var(--line); border-radius:26px; overflow:hidden; box-shadow:var(--shadow); }
+    .hero { padding:36px 34px 30px; text-align:center; }
+    .portrait-wrap { width:150px; height:150px; margin:0 auto 22px; padding:5px; border:1px solid #d9e2dd; border-radius:50%; background:#fff; }
+    .portrait { width:100%; height:100%; object-fit:cover; object-position:center 35%; border-radius:50%; display:block; }
+    .eyebrow { color:var(--gold); font-size:11px; font-weight:800; letter-spacing:.19em; text-transform:uppercase; }
+    h1 { margin:8px 0 4px; font-family: Georgia, "Times New Roman", serif; font-size:clamp(32px, 7vw, 43px); line-height:1.12; font-weight:500; letter-spacing:-.035em; }
+    .role { margin:8px auto 0; max-width:560px; color:var(--teal); font-size:16px; font-weight:650; }
+    .location { margin:7px 0 0; color:var(--muted); font-size:14px; }
+    .intro { max-width:570px; margin:20px auto 0; color:#596563; font-size:14px; }
+    .actions { display:grid; grid-template-columns:1fr 1fr; gap:10px; max-width:490px; margin:25px auto 0; }
+    .btn { min-height:48px; padding:12px 16px; display:flex; justify-content:center; align-items:center; gap:9px; border-radius:12px; font-size:14px; font-weight:700; transition:transform .18s ease, background .18s ease; }
+    .btn:hover { transform:translateY(-2px); }
+    .primary { color:#fff; background:var(--teal); }
+    .primary:hover { background:var(--teal-dark); }
+    .secondary { color:var(--teal-dark); background:#f2f6f3; border:1px solid #e0e9e3; }
+    .section { padding:25px 30px; border-top:1px solid var(--line); }
+    .section-title { margin:0 0 15px; font-family:Georgia,serif; font-size:22px; font-weight:500; }
+    .credentials { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .credential { padding:14px 15px; border:1px solid var(--line); border-radius:13px; background:#fcfdfc; }
+    .credential strong { display:block; font-size:14px; color:var(--ink); }
+    .credential span { display:block; margin-top:3px; color:var(--muted); font-size:12px; }
+    .experience { display:flex; align-items:center; gap:14px; padding:15px 16px; border-radius:14px; background:#f2f6f3; }
+    .number { color:var(--teal); font-family:Georgia,serif; font-size:34px; line-height:1; white-space:nowrap; }
+    .experience p { margin:0; color:#56635f; font-size:13px; }
+    .hospital { display:flex; justify-content:space-between; align-items:center; gap:14px; padding:15px 16px; border:1px solid var(--line); border-radius:14px; }
+    .hospital strong { display:block; font-size:15px; }
+    .hospital span { display:block; color:var(--muted); font-size:13px; margin-top:3px; }
+    .small-link { color:var(--teal); font-size:13px; font-weight:750; white-space:nowrap; }
+    .contact-list { display:grid; gap:9px; }
+    .contact-item { display:flex; align-items:center; gap:13px; padding:13px 14px; border:1px solid var(--line); border-radius:13px; }
+    .icon { flex:0 0 34px; width:34px; height:34px; display:grid; place-items:center; border-radius:10px; background:#f0f5f1; color:var(--teal); font-size:16px; }
+    .contact-copy { min-width:0; }
+    .contact-copy small { display:block; color:var(--muted); font-size:11px; letter-spacing:.06em; text-transform:uppercase; }
+    .contact-copy strong { display:block; overflow-wrap:anywhere; font-size:14px; font-weight:650; }
+    .socials { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+    .social { min-height:48px; display:flex; align-items:center; justify-content:center; border:1px solid var(--line); border-radius:12px; color:var(--teal-dark); font-size:13px; font-weight:700; background:#fff; }
+    .social:hover { background:#f2f6f3; }
+    .footer { padding:20px 10px 0; text-align:center; color:#89928e; font-size:11px; }
+    .disclaimer { margin:13px auto 0; max-width:580px; color:#87918c; font-size:11px; }
+    @media (max-width:520px) {
+      .page { width:min(100% - 22px, 760px); padding-top:18px; }
+      .hero { padding:29px 19px 25px; }
+      .section { padding:22px 18px; }
+      .portrait-wrap { width:136px; height:136px; }
+      .credentials { grid-template-columns:1fr 1fr; }
+      .actions { gap:8px; }
+      .btn { padding:11px 8px; font-size:13px; }
+      .top-note { font-size:10px; }
+    }
+    @media (max-width:360px) {
+      .credentials { grid-template-columns:1fr; }
+      .socials { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="topline">
+      <div class="brand"><span class="brand-mark">C</span><span>Dr. Charu Malik</span></div>
+      <div class="top-note">OPHTHALMOLOGY · NOIDA</div>
+    </div>
+
+    <article class="card">
+      <header class="hero">
+        <div class="portrait-wrap">
+          <img class="portrait" src="assets/dr-charu-malik.jpg" alt="Portrait of Dr. Charu Malik">
+        </div>
+        <div class="eyebrow">Professional Profile</div>
+        <h1>Dr. Charu Malik</h1>
+        <p class="role">Ophthalmologist | Vitreo-Retina Specialist</p>
+        <p class="location">Max Hospital, Sector 128, Noida</p>
+        <p class="intro">
+          Specialist in eye care and vitreoretinal services, with over 15 years of professional experience.
+          Explore the professional profile, connect, or get in touch using the links below.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="tel:+919891054855">☎ &nbsp;Call</a>
+          <a class="btn secondary" href="https://wa.me/919891054855" target="_blank" rel="noopener">WhatsApp ↗</a>
+          <a class="btn secondary" href="mailto:chars1805@yahoo.co.in">✉ &nbsp;Email</a>
+          <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=Max+Hospital+Sector+128+Noida" target="_blank" rel="noopener">⌖ &nbsp;Hospital location</a>
+        </div>
+      </header>
+
+      <section class="section">
+        <h2 class="section-title">Qualifications & Recognition</h2>
+        <div class="credentials">
+          <div class="credential"><strong>MBBS</strong><span>Maulana Azad Medical College (MAMC)</span></div>
+          <div class="credential"><strong>MS</strong><span>Postgraduate qualification</span></div>
+          <div class="credential"><strong>DNB</strong><span>Diplomate of National Board</span></div>
+          <div class="credential"><strong>FNB</strong><span>Fellowship of National Board</span></div>
+        </div>
+        <div class="experience" style="margin-top:12px">
+          <div class="number">15+</div>
+          <p><strong>Years of experience</strong><br>As listed in the doctor's professional Instagram bio.</p>
+        </div>
+        <div class="experience" style="margin-top:10px">
+          <div class="number">2025</div>
+          <p><strong>Indian Doctors Pride Award</strong><br>Recognition listed in the doctor's professional Instagram bio.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Professional Association</h2>
+        <div class="hospital">
+          <div><strong>Max Hospital</strong><span>Sector 128, Noida</span></div>
+          <a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Max+Hospital+Sector+128+Noida" target="_blank" rel="noopener">View map ↗</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-list">
+          <a class="contact-item" href="tel:+919891054855">
+            <span class="icon">☎</span><span class="contact-copy"><small>Phone</small><strong>+91 98910 54855</strong></span>
+          </a>
+          <a class="contact-item" href="https://wa.me/919891054855" target="_blank" rel="noopener">
+            <span class="icon">◉</span><span class="contact-copy"><small>WhatsApp</small><strong>+91 98910 54855</strong></span>
+          </a>
+          <a class="contact-item" href="mailto:chars1805@yahoo.co.in">
+            <span class="icon">✉</span><span class="contact-copy"><small>Email</small><strong>chars1805@yahoo.co.in</strong></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Connect</h2>
+        <div class="socials">
+          <a class="social" href="https://www.instagram.com/drcharumalik.ophthalmologist/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a class="social" href="https://www.facebook.com/share/1FtUcnymnH/" target="_blank" rel="noopener">Facebook ↗</a>
+          <a class="social" href="https://www.linkedin.com/in/charu-malik-124b80aaa" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </section>
+    </article>
+
+    <footer class="footer">
+      © <span id="year"></span> Dr. Charu Malik · Professional profile
+      <p class="disclaimer">This page shares professional and contact information. It is not a substitute for a medical consultation or emergency care.</p>
+    </footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
